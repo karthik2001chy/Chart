@@ -1,0 +1,52 @@
+# Development environment configuration
+server:
+  address: 0.0.0.0
+  port: 8081
+
+
+
+  # Bind to all network interfaces for LAN access
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chartdb
+    username: karthik
+    password:
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  
+  # Redis Development (optional)
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2000
+
+# Development JWT (use secure key in production!)
+jwt:
+  secret: dev-secret-key-for-testing-only-change-in-production-32-characters-minimum
+  access-token-expiration: 86400000     # 24 hours (for easier dev testing)
+  refresh-token-expiration: 2592000000  # 30 days
+
+# Development CORS (allow all in dev)
+cors:
+  allowed-origins:
+    - http://localhost:5173
+    - http://localhost:3000
+    - http://127.0.0.1:5173
+    - http://127.0.0.1:3000
+    - http://192.168.31.243:5173
+    - http://192.168.31.243:3000
+
+# Debug Logging
+logging:
+  level:
+    com.chartdb: DEBUG
+    org.springframework.security: DEBUG
+    org.springframework.websocket: DEBUG
+    org.hibernate.SQL: WARN
+
