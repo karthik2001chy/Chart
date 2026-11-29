@@ -45,7 +45,7 @@ cors:
 # Debug Logging
 logging:
   level:
-    com.chartdb: DEBUG
+    com.karthik: DEBUG
     org.springframework.security: DEBUG
     org.springframework.websocket: DEBUG
     org.hibernate.SQL: WARN

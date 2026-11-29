@@ -44,7 +44,7 @@ cors:
 logging:
   level:
     root: WARN
-    com.chartdb: INFO
+    com.karthik: INFO
     org.springframework.web: WARN
     org.springframework.security: WARN
 

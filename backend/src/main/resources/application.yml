@@ -1,7 +1,7 @@
 # Main application configuration
 spring:
   application:
-    name: chartdb-backend
+    name: karthik-backend
   
   profiles:
     active: dev
@@ -92,7 +92,7 @@ websocket:
 logging:
   level:
     root: INFO
-    com.chartdb: DEBUG
+    com.karthik: DEBUG
     org.springframework.web: INFO
     org.springframework.websocket: DEBUG
 
